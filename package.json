@@ -1,0 +1,19 @@
+{
+  "name": "task-deliverables-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Antigravity plugin that renders an interactive deliverables card at task completion with one-click file opening and folder reveal.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/plugin.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

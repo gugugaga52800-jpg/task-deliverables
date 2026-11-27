@@ -1,0 +1,15 @@
+{
+  "name": "task-deliverables",
+  "displayName": "交付文件小卡片 (Task Deliverables)",
+  "version": "1.0.0",
+  "author": "gugugaga52800-jpg",
+  "repository": "https://github.com/gugugaga52800-jpg/task-deliverables",
+  "homepage": "https://github.com/gugugaga52800-jpg/task-deliverables",
+  "description": "在任务执行结束后，若过程中生成了需要用户点击查看或运行的成品文件（如 exe 启动程序、Word 实验报告、PDF 文档、Excel 报表、压缩包等），自动在回复尾部展示包含这些文件的小卡片，并在每个文件尾部提供一键打开所在文件夹的按钮。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "制作一份结构完整的实验报告 Word 文档",
+    "编写一个桌面计算器程序并打包成 exe 可执行文件",
+    "生成一份销售统计 Excel 表格并打包为 zip 压缩包"
+  ]
+}

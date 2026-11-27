@@ -1,0 +1,31 @@
+{
+  "deliverables-tracker": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node hooks/lifecycle.mjs PreInvocation",
+        "timeout": 10
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "write_file|run_command|call_mcp_tool|.*show_deliverables.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node hooks/lifecycle.mjs PostToolUse",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node hooks/lifecycle.mjs Stop",
+        "timeout": 12
+      }
+    ]
+  }
+}

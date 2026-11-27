@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="cardGrad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="72" y1="72" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer rounded container with ~11% margin (14px on 128px) -->
+  <rect x="14" y="18" width="88" height="88" rx="20" fill="url(#cardGrad)"/>
+  <rect x="15.5" y="19.5" width="85" height="85" rx="18.5" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="3"/>
+  <!-- File rows inside card -->
+  <rect x="28" y="36" width="60" height="13" rx="6.5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <circle cx="35" cy="42.5" r="3" fill="#2563EB"/>
+  <rect x="28" y="56" width="48" height="13" rx="6.5" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="35" cy="62.5" r="3" fill="#2563EB"/>
+  <rect x="28" y="76" width="36" height="13" rx="6.5" fill="#FFFFFF" fill-opacity="0.68"/>
+  <circle cx="35" cy="82.5" r="3" fill="#2563EB"/>
+  <!-- Folder action badge at bottom-right -->
+  <circle cx="92" cy="90" r="23" fill="#0F172A" fill-opacity="0.22"/>
+  <circle cx="92" cy="89" r="21" fill="url(#badgeGrad)" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M81 83.5C81 82.1193 82.1193 81 83.5 81H88.8L91.2 83.8H100.5C101.881 83.8 103 84.9193 103 86.3V95.5C103 96.8807 101.881 98 100.5 98H83.5C82.1193 98 81 96.8807 81 95.5V83.5Z" fill="#FFFFFF"/>
+</svg>
